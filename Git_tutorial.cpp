@@ -4,7 +4,7 @@ int main(){
     for (int i=0;i<=10;i++){
         cout<<"fuck seradj";
 	cout<<"and anes";
-	cout<<"and everyone else";
+	cout<<"everyone else";
     }
     return 0 ;
 }
